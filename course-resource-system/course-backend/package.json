@@ -1,0 +1,92 @@
+{
+  "name": "course-backend",
+  "version": "1.0.0",
+  "description": "课程资源管理系统后端",
+  "main": "dist/app.js",
+  "scripts": {
+    "dev": "nodemon src/app.ts",
+    "start": "node dist/app.js",
+    "start:dev": "ts-node src/app.ts",
+    "build": "tsc",
+    "preview": "node dist/app.js",
+    "create-admin": "ts-node src/scripts/createAdminUser.ts",
+    "test-system": "ts-node src/scripts/testSystem.ts",
+    "fix-system": "node src/scripts/fix-system.js",
+    "health-check": "ts-node scripts/healthCheck.ts",
+    "stats": "ts-node scripts/generateStats.ts",
+    "fix-images": "ts-node scripts/fixCourseImages.ts",
+    "fix-images-all": "ts-node scripts/fixCourseImages.ts",
+    "fix-images:advanced": "ts-node scripts/fixCourseImagesAdvanced.ts",
+    "manual-fix-images": "ts-node scripts/manualFixImages.ts",
+    "verify-images": "ts-node scripts/verifyImageFix.ts",
+    "debug-images": "ts-node scripts/debugImages.ts",
+    "check-images": "ts-node scripts/checkImageStatus.ts",
+    "seed": "ts-node scripts/seedDatabase.ts",
+    "migrate": "ts-node scripts/migrateDatabase.ts",
+    "backup": "ts-node scripts/backupDatabase.ts",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "lint": "eslint src/**/*.ts",
+    "lint:fix": "eslint src/**/*.ts --fix",
+    "format": "prettier --write src/**/*.ts",
+    "type-check": "tsc --noEmit",
+    "type-check:watch": "tsc --noEmit --watch",
+    "clean": "rm -rf dist",
+    "clean:all": "rm -rf dist node_modules package-lock.json",
+    "docker:build": "docker build -t course-backend .",
+    "docker:run": "docker run -p 5000:5000 course-backend",
+    "docker:compose": "docker-compose up",
+    "docker:compose:build": "docker-compose up --build"
+  },
+  "dependencies": {
+    "@ant-design/compatible": "^5.1.4",
+    "axios": "^1.6.2",
+    "bcryptjs": "^2.4.3",
+    "cheerio": "^1.0.0-rc.12",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.0.3",
+    "multer": "^1.4.5-lts.1"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/jest": "^29.5.11",
+    "@types/jsonwebtoken": "^9.0.5",
+    "@types/mongoose": "^5.11.97",
+    "@types/multer": "^1.4.13",
+    "@types/node": "^20.10.5",
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.15.0",
+    "eslint": "^8.56.0",
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.2",
+    "prettier": "^3.1.1",
+    "ts-jest": "^29.1.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "course",
+    "resource",
+    "management",
+    "typescript",
+    "mongodb"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/course-resource-system.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/course-resource-system/issues"
+  },
+  "homepage": "https://github.com/yourusername/course-resource-system#readme"
+}

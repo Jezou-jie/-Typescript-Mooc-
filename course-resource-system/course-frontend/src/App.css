@@ -1,0 +1,299 @@
+/* course-frontend/src/App.css */
+
+.App {
+  padding: 20px;
+  min-height: 100vh;
+  background-color: #f0f2f5;
+  transition: all 0.3s ease;
+}
+
+.ant-table-wrapper {
+  margin-top: 16px;
+}
+
+.ant-card {
+  margin-bottom: 16px;
+  transition: all 0.3s ease;
+}
+
+.ant-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.ant-descriptions-title {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* ==================== 悬停效果 ==================== */
+.user-dropdown:hover {
+  background-color: #e8e8e8 !important;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* 按钮悬停效果 */
+.ant-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* 卡片悬停效果 */
+.ant-card-hoverable:hover {
+  transform: translateY(-2px);
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+/* 表格行悬停效果 */
+.ant-table-tbody > tr:hover > td {
+  background-color: #fafafa !important;
+}
+
+/* 链接悬停效果 */
+.ant-typography a:hover {
+  color: #1890ff;
+  text-decoration: underline;
+}
+
+/* 菜单项悬停效果 */
+.ant-menu-item:hover {
+  color: #1890ff;
+  background-color: rgba(24, 144, 255, 0.1);
+}
+
+/* 标签页悬停效果 */
+.ant-tabs-tab:hover {
+  color: #1890ff;
+}
+
+/* 输入框聚焦效果 */
+.ant-input:focus,
+.ant-input-focused {
+  border-color: #1890ff;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+}
+
+/* ==================== 动画效果 ==================== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.slide-in {
+  animation: slideIn 0.4s ease-out;
+}
+
+/* ==================== 自定义组件样式 ==================== */
+.loading-spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: #8c8c8c;
+}
+
+.empty-state-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+  color: #d9d9d9;
+}
+
+.success-message {
+  background-color: #f6ffed;
+  border: 1px solid #b7eb8f;
+  border-radius: 4px;
+  padding: 12px;
+  margin-bottom: 16px;
+}
+
+.error-message {
+  background-color: #fff2f0;
+  border: 1px solid #ffccc7;
+  border-radius: 4px;
+  padding: 12px;
+  margin-bottom: 16px;
+}
+
+.warning-message {
+  background-color: #fffbe6;
+  border: 1px solid #ffe58f;
+  border-radius: 4px;
+  padding: 12px;
+  margin-bottom: 16px;
+}
+
+/* ==================== 布局辅助类 ==================== */
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.mt-8 {
+  margin-top: 8px;
+}
+
+.mt-16 {
+  margin-top: 16px;
+}
+
+.mt-24 {
+  margin-top: 24px;
+}
+
+.mb-8 {
+  margin-bottom: 8px;
+}
+
+.mb-16 {
+  margin-bottom: 16px;
+}
+
+.mb-24 {
+  margin-bottom: 24px;
+}
+
+.ml-8 {
+  margin-left: 8px;
+}
+
+.mr-8 {
+  margin-right: 8px;
+}
+
+.p-16 {
+  padding: 16px;
+}
+
+.p-24 {
+  padding: 24px;
+}
+
+/* ==================== 响应式调整 ==================== */
+@media (max-width: 768px) {
+  .App {
+    padding: 10px;
+  }
+  
+  .ant-row {
+    margin: 0 !important;
+  }
+  
+  .ant-col {
+    margin-bottom: 16px;
+  }
+  
+  .ant-card {
+    margin-bottom: 12px;
+  }
+  
+  .ant-table-wrapper {
+    margin-top: 12px;
+  }
+  
+  .desktop-only {
+    display: none !important;
+  }
+  
+  .mobile-full-width {
+    width: 100% !important;
+  }
+}
+
+@media (min-width: 769px) {
+  .mobile-only {
+    display: none !important;
+  }
+}
+
+/* ==================== 暗色主题适配 ==================== */
+@media (prefers-color-scheme: dark) {
+  .App {
+    background-color: #141414;
+    color: rgba(255, 255, 255, 0.85);
+  }
+  
+  .ant-card {
+    background-color: #1f1f1f;
+    border-color: #434343;
+  }
+  
+  .ant-table {
+    background-color: #1f1f1f;
+    color: rgba(255, 255, 255, 0.85);
+  }
+  
+  .ant-table-tbody > tr:hover > td {
+    background-color: #262626 !important;
+  }
+  
+  .user-dropdown:hover {
+    background-color: #434343 !important;
+  }
+}
+
+/* ==================== 打印样式 ==================== */
+@media print {
+  .App {
+    padding: 0;
+    background-color: white;
+  }
+  
+  .no-print {
+    display: none !important;
+  }
+  
+  .ant-table {
+    border: 1px solid #d9d9d9;
+  }
+  
+  .ant-table-thead > tr > th {
+    background-color: #fafafa !important;
+    border-bottom: 2px solid #d9d9d9;
+  }
+}
